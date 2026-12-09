@@ -30,3 +30,9 @@ $("h2").hasClass("margin-50");
 $(".one").text("Hello"); // changes every thing inside " "
 $(".three").text("<i>Dwarka</i>") // doesn't appy style
 $(".two").html("<i>Dwarka</i>"); // changes only text and apply style
+
+
+$("a").attr("href"); //gives which attribute is applied on 'a' 
+$("a").attr("href", "https://github.com/dwarkadhishd");// apply new attribute
+
+$("h2").attr("class"); // tells which classes are applied on 'h2'

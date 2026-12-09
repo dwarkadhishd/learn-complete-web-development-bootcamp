@@ -63,7 +63,7 @@ $("button").click(function(){
     $("h2").css("color", "blue");
 });
 
-// key down - when ever you press key it will change and detect
+// key down - when ever you press key it will change and detect 
 $(document).keydown(function(event){
     $("h1").html(event.key);
 });

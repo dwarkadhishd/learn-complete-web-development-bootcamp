@@ -26,3 +26,7 @@ $("h2").addClass("big-title margin-50");
 
 // this will check that it has a perticular class or not in that element
 $("h2").hasClass("margin-50");
+
+$(".one").text("Hello"); // changes every thing inside " "
+$(".three").text("<i>Dwarka</i>") // doesn't appy style
+$(".two").html("<i>Dwarka</i>"); // changes only text and apply style

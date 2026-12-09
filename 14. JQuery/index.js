@@ -36,3 +36,34 @@ $("a").attr("href"); //gives which attribute is applied on 'a'
 $("a").attr("href", "https://github.com/dwarkadhishd");// apply new attribute
 
 $("h2").attr("class"); // tells which classes are applied on 'h2'
+
+
+//=================
+// Event Listeners
+//=================
+// ones you click on this 'h2' so it will change color
+$("h2").click(function() {
+    $("h2").css("color", "purple");
+});
+
+
+//=========================
+// Event Listeners for all
+//=========================
+// normal javascript
+for (var i = 0; i<5; i++){
+    document.querySelectorAll("button")[i].addEventListener("click",function(){
+        document.querySelector("h2").style.color = "blue";
+    });
+}
+
+// jquery
+
+$("button").click(function(){
+    $("h2").css("color", "blue");
+});
+
+
+$(document).keydown(function(event){
+    $("h1").html(event.key);
+});
